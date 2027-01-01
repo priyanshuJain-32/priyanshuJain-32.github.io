@@ -1,7 +1,9 @@
 import './style.css'
 import { renderBooks } from './books'
+// import { renderJourney } from './journey'  // re-enable once milestones are confirmed
 
 renderBooks()
+// renderJourney()
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -12,7 +14,7 @@ window.addEventListener('scroll', onScroll, { passive: true })
 onScroll()
 
 // Reveal sections and cards as they enter the viewport
-const revealables = document.querySelectorAll<HTMLElement>('.section-head, .card, .timeline li, .reels figure, .cols > div, .edu > div, .spine, .now-card')
+const revealables = document.querySelectorAll<HTMLElement>('.section-head, .card, .timeline li, .reels figure, .cols > div, .edu > div, .spine, .now-card, .stop')
 revealables.forEach((el) => el.classList.add('reveal'))
 const revealer = new IntersectionObserver((entries) => {
   for (const e of entries) {

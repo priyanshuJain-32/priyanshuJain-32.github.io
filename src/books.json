@@ -18,6 +18,7 @@
    "featured": true,
    "review": "",
    "year": "2026",
+   "read": "Nov 2026",
    "count": 1
   },
   {
@@ -28,6 +29,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Sep 2026",
    "count": 1
   },
   {
@@ -38,6 +40,7 @@
    "featured": true,
    "review": "",
    "year": "2026",
+   "read": "Oct 2026",
    "count": 1
   },
   {
@@ -48,6 +51,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -58,6 +62,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -68,6 +73,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Sep 2026",
    "count": 1
   },
   {
@@ -78,6 +84,7 @@
    "featured": true,
    "review": "",
    "year": "2026",
+   "read": "Sep 2026",
    "count": 1
   },
   {
@@ -88,6 +95,7 @@
    "featured": false,
    "review": "The book has been a teacher to me. Reading each and every page was like being in a lecture, but the lecturer was not boring this time.  Macroeconomics which might seem confusing has been made simple in this book. Anyone starting in their MBA careers or aspiring to learn about how the world generally works should read it.",
    "year": "2020",
+   "read": "2020",
    "count": 1
   },
   {
@@ -98,6 +106,7 @@
    "featured": false,
    "review": "",
    "year": "2020",
+   "read": "Feb 2020",
    "count": 1
   },
   {
@@ -108,6 +117,7 @@
    "featured": false,
    "review": "",
    "year": "2020",
+   "read": "Feb 2020",
    "count": 1
   },
   {
@@ -118,6 +128,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
+   "read": "2019",
    "count": 1
   },
   {
@@ -128,6 +139,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -138,6 +150,7 @@
    "featured": true,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -148,6 +161,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -158,6 +172,7 @@
    "featured": false,
    "review": "",
    "year": "2021",
+   "read": "Feb 2021",
    "count": 1
   },
   {
@@ -168,6 +183,7 @@
    "featured": false,
    "review": "Fantastic work on covering all the crucial aspects of current as well as past issues. This book does not leave its link even for a short moment throughout. Simple language adds to the understanding and clarity it delivers in such a coherent manner. Books like these have the power to change paradigms and create the kind of awakening we need today in youth. How he has pointed to Ayn Rand's misleading philosophy, AI and CRISPR it's remarkable. Indeed inequality and climate crisis are the biggest threats society is facing right now. Overall this is the most important book one will ever read in a lifetime.",
    "year": "2020",
+   "read": "Feb 2020",
    "count": 1
   },
   {
@@ -178,6 +194,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
+   "read": "2019",
    "count": 1
   },
   {
@@ -188,6 +205,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
+   "read": "2019",
    "count": 1
   },
   {
@@ -198,6 +216,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
+   "read": "2019",
    "count": 1
   },
   {
@@ -208,6 +227,7 @@
    "featured": true,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -218,6 +238,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -228,6 +249,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -238,6 +260,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -248,6 +271,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -258,6 +282,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -268,6 +293,7 @@
    "featured": true,
    "review": "",
    "year": "2026",
+   "read": "Dec 2026",
    "count": 1
   },
   {
@@ -278,6 +304,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Dec 2026",
    "count": 1
   },
   {
@@ -288,6 +315,7 @@
    "featured": true,
    "review": "",
    "year": "2026",
+   "read": "Oct 2026",
    "count": 1
   },
   {
@@ -298,106 +326,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "The Hitchhiker's Guide to the Galaxy",
-   "author": "Douglas Adams",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "The Humans",
-   "author": "Matt Haig",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "The story told from a unique perspective surprises you on the first page. After that, its becomes difficult to put down. One wants to know how does this guest has found our home. Its akin to showing your car to your best friend as listening to them try it out for the first time. You want to know their expressions, their stupid questions about seemingly normal things and the fun that you get by experiencing it. The story is easy to imagine, the experience even intrigues the reader to imagine, what if I was on some other planet.  Matt Haig did it and helped me find meaning in life once again. Just like he did with Midnight Library. Thank you.",
-   "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "The Last Question",
-   "author": "Isaac Asimov",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "The Midnight Library",
-   "author": "Matt Haig",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "The Three-Body Problem",
-   "author": "Liu Cixin",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": true,
-   "review": "",
-   "year": "2026",
-   "count": 1
-  },
-  {
-   "title": "Fahrenheit 451",
-   "author": "Ray Bradbury",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2021",
-   "count": 1
-  },
-  {
-   "title": "The Time Machine",
-   "author": "H.G. Wells",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "1984",
-   "author": "George Orwell",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2018",
-   "count": 1
-  },
-  {
-   "title": "Frankenstein",
-   "author": "Mary Wollstonecraft Shelley",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2018",
-   "count": 1
-  },
-  {
-   "title": "Animal Farm",
-   "author": "George Orwell",
-   "theme": "Science fiction",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "",
+   "read": "Nov 2026",
    "count": 1
   },
   {
@@ -408,7 +337,118 @@
    "shelf": "read",
    "featured": false,
    "review": "",
-   "year": ""
+   "year": "2026",
+   "read": "2023–2026"
+  },
+  {
+   "title": "The Hitchhiker's Guide to the Galaxy",
+   "author": "Douglas Adams",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "read": "Nov 2026",
+   "count": 1
+  },
+  {
+   "title": "The Humans",
+   "author": "Matt Haig",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "The story told from a unique perspective surprises you on the first page. After that, its becomes difficult to put down. One wants to know how does this guest has found our home. Its akin to showing your car to your best friend as listening to them try it out for the first time. You want to know their expressions, their stupid questions about seemingly normal things and the fun that you get by experiencing it. The story is easy to imagine, the experience even intrigues the reader to imagine, what if I was on some other planet.  Matt Haig did it and helped me find meaning in life once again. Just like he did with Midnight Library. Thank you.",
+   "year": "2026",
+   "read": "Sep 2026",
+   "count": 1
+  },
+  {
+   "title": "The Last Question",
+   "author": "Isaac Asimov",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "read": "Nov 2026",
+   "count": 1
+  },
+  {
+   "title": "The Midnight Library",
+   "author": "Matt Haig",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "read": "Nov 2026",
+   "count": 1
+  },
+  {
+   "title": "The Three-Body Problem",
+   "author": "Liu Cixin",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "read": "Sep 2026",
+   "count": 1
+  },
+  {
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2021",
+   "read": "Feb 2021",
+   "count": 1
+  },
+  {
+   "title": "The Time Machine",
+   "author": "H.G. Wells",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "2019",
+   "count": 1
+  },
+  {
+   "title": "1984",
+   "author": "George Orwell",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "read": "Oct 2018",
+   "count": 1
+  },
+  {
+   "title": "Frankenstein",
+   "author": "Mary Wollstonecraft Shelley",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "read": "Oct 2018",
+   "count": 1
+  },
+  {
+   "title": "Animal Farm",
+   "author": "George Orwell",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "read": "",
+   "count": 1
   },
   {
    "title": "Ghachar Ghochar",
@@ -418,6 +458,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Sep 2026",
    "count": 1
   },
   {
@@ -428,6 +469,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Oct 2026",
    "count": 1
   },
   {
@@ -438,6 +480,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Oct 2026",
    "count": 1
   },
   {
@@ -448,6 +491,7 @@
    "featured": false,
    "review": "",
    "year": "2021",
+   "read": "Mar 2021",
    "count": 1
   },
   {
@@ -458,6 +502,7 @@
    "featured": false,
    "review": "",
    "year": "2020",
+   "read": "Jan 2020",
    "count": 1
   },
   {
@@ -468,6 +513,7 @@
    "featured": false,
    "review": "",
    "year": "2020",
+   "read": "2020",
    "count": 1
   },
   {
@@ -478,6 +524,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
+   "read": "2019",
    "count": 1
   },
   {
@@ -488,66 +535,7 @@
    "featured": false,
    "review": "",
    "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "Notes from Underground",
-   "author": "Fyodor Dostoevsky",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "On the Significance of Science and Art",
-   "author": "Leo Tolstoy",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "The Cause Of It All",
-   "author": "Leo Tolstoy",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "The Grand Inquisitor",
-   "author": "Fyodor Dostoevsky",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "The Power Of Darkness",
-   "author": "Leo Tolstoy",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2019",
-   "count": 1
-  },
-  {
-   "title": "The Great Gatsby",
-   "author": "F. Scott Fitzgerald",
-   "theme": "Classics & literature",
-   "shelf": "read",
-   "featured": false,
-   "review": "",
-   "year": "2018",
+   "read": "2019",
    "count": 1
   },
   {
@@ -558,7 +546,74 @@
    "shelf": "read",
    "featured": false,
    "review": "",
-   "year": ""
+   "year": "2019",
+   "read": "2018–2019"
+  },
+  {
+   "title": "Notes from Underground",
+   "author": "Fyodor Dostoevsky",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "2019",
+   "count": 1
+  },
+  {
+   "title": "On the Significance of Science and Art",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "Feb 2019",
+   "count": 1
+  },
+  {
+   "title": "The Cause Of It All",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Grand Inquisitor",
+   "author": "Fyodor Dostoevsky",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Power Of Darkness",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "read": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "read": "Nov 2018",
+   "count": 1
   },
   {
    "title": "The Alchemist",
@@ -568,6 +623,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -578,6 +634,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -588,6 +645,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Dec 2026",
    "count": 1
   },
   {
@@ -598,6 +656,7 @@
    "featured": false,
    "review": "",
    "year": "2021",
+   "read": "Feb 2021",
    "count": 1
   },
   {
@@ -608,6 +667,7 @@
    "featured": false,
    "review": "",
    "year": "2020",
+   "read": "Jul 2020",
    "count": 1
   },
   {
@@ -618,6 +678,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -628,7 +689,8 @@
    "shelf": "read",
    "featured": false,
    "review": "",
-   "year": ""
+   "year": "",
+   "read": ""
   },
   {
    "title": "Shutter Island",
@@ -638,6 +700,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   },
   {
@@ -648,6 +711,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Sep 2026",
    "count": 1
   },
   {
@@ -658,6 +722,7 @@
    "featured": false,
    "review": "",
    "year": "2026",
+   "read": "Oct 2026",
    "count": 1
   },
   {
@@ -668,6 +733,7 @@
    "featured": false,
    "review": "",
    "year": "",
+   "read": "",
    "count": 1
   }
  ],

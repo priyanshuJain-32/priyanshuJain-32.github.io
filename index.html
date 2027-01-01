@@ -48,6 +48,19 @@
         <div><b>0.5%</b><span>top of ~6,500 Kaggle teams (silver medal)</span></div>
       </section>
 
+      <section id="journey" class="section journey" hidden>
+        <div class="wrap section-head">
+          <span class="num">00</span>
+          <h2>Journey so far</h2>
+          <p>From the bridge of a container ship to building with LLMs. Drag or use the arrows.</p>
+        </div>
+        <div class="wrap journey-bar">
+          <div class="legend" id="journey-legend"></div>
+          <div class="arrows"><button id="journey-prev" aria-label="Earlier">←</button><button id="journey-next" aria-label="Later">→</button></div>
+        </div>
+        <ol class="track" id="journey-track"></ol>
+      </section>
+
       <section id="work" class="wrap section">
         <div class="section-head">
           <span class="num">01</span>
@@ -145,16 +158,6 @@
             <p class="stack">Python · machine learning</p>
           </article>
 
-          <article class="card soon">
-            <div class="meta"><span class="tag">In progress</span><span>2027</span></div>
-            <h3>Vessel ETA on Google Cloud</h3>
-            <p class="sub">From ship-tracking data to a monitored prediction service</p>
-            <p>
-              Public AIS data in BigQuery, a Vertex AI training pipeline, serving on Cloud Run with drift
-              monitoring and CI/CD, and an LLM agent on top that answers berth-window questions.
-            </p>
-            <p class="stack">GCP · Vertex AI · BigQuery · Cloud Run · Terraform</p>
-          </article>
         </div>
       </section>
 

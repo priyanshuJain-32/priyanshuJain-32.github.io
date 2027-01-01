@@ -31,6 +31,17 @@ def clean_title(t):
     return t.split(":")[0].strip() if len(t) > 48 and ":" in t else t.strip()
 
 
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+def read_label(d):
+    """'2026/12/25' -> 'Dec 2026'; '2019/01/01' (Goodreads default) -> '2019'; blank -> ''."""
+    if not d:
+        return ""
+    y, m, day = (d.split("/") + ["", ""])[:3]
+    return y if (m, day) == ("01", "01") else f"{MONTHS[int(m) - 1]} {y}"
+
+
 def theme_of(title):
     for name, keys in THEMES:
         if any(k.lower() in title.lower() for k in keys):
@@ -50,13 +61,22 @@ for r in rows:
     if s and shelf == "read":
         key = s[1]
         series.setdefault(key, {"title": key, "author": s[2], "count": 0, "theme": theme_of(raw), "shelf": "read",
-                                "featured": False, "review": "", "year": ""})
+                                "featured": False, "review": "", "year": "", "read": "", "dates": []})
         series[key]["count"] += 1
+        if r["Date Read"]:
+            series[key]["dates"].append(r["Date Read"])
         continue
     review = re.sub(r"<br\s*/?>", " ", r["My Review"] or "").strip()
     books.append({"title": clean_title(raw), "author": author, "theme": theme_of(raw), "shelf": shelf,
                   "featured": any(f in raw for f in FEATURED), "review": review,
-                  "year": (r["Date Read"] or "")[:4], "count": 1})
+                  "year": (r["Date Read"] or "")[:4], "read": read_label(r["Date Read"]), "count": 1})
+for sv in series.values():
+    if sv["dates"]:
+        ys = sorted(d[:4] for d in sv.pop("dates"))
+        sv["read"] = ys[0] if ys[0] == ys[-1] else f"{ys[0]}–{ys[-1]}"
+        sv["year"] = ys[-1]
+    else:
+        sv.pop("dates")
 books += list(series.values())
 order = {name: i for i, (name, _) in enumerate(THEMES)}
 books.sort(key=lambda b: (order.get(b["theme"], 99), b["year"] == "", -int(b["year"] or 0), b["title"]))

@@ -8,6 +8,7 @@ interface Book {
   featured: boolean
   review: string
   year: string
+  read: string
   count: number
 }
 
@@ -38,7 +39,7 @@ export function renderBooks(): void {
   if (feat) {
     feat.innerHTML = books.filter((b) => b.featured).map((b, i) => `
       <figure class="spine" style="--c:${PALETTE[i % PALETTE.length]}">
-        <h4>${titleHtml(b.title)}</h4><figcaption>${esc(b.author)}</figcaption>
+        <h4>${titleHtml(b.title)}</h4><figcaption>${esc(b.author)}${b.read ? `<span>Read ${esc(b.read)}</span>` : ''}</figcaption>
       </figure>`).join('')
   }
 
@@ -49,7 +50,7 @@ export function renderBooks(): void {
       if (!list.length) return ''
       const n = list.reduce((a, b) => a + b.count, 0)
       return `<details><summary><span>${esc(t)}</span><span class="count">${n}</span></summary><ul>${list.map((b) => `
-        <li><b>${esc(b.title.split(':')[0])}</b>${b.count > 1 ? ` <em>(${b.count} books)</em>` : ''} <span>· ${esc(b.author)}</span>
+        <li><b>${esc(b.title.split(':')[0])}</b>${b.count > 1 ? ` <em>(${b.count} books)</em>` : ''} <span>· ${esc(b.author)}</span>${b.read ? `<time>${esc(b.read)}</time>` : ''}
         ${b.review ? `<q>${esc(b.review.length > 160 ? b.review.slice(0, 157).trimEnd() + '…' : b.review)}</q>` : ''}</li>`).join('')}</ul></details>`
     }).join('')
   }
