@@ -5,6 +5,13 @@ import { renderJourney } from './journey'
 renderBooks()
 renderJourney()
 
+// Dark mode toggle (initial theme is set by an inline script in index.html)
+document.getElementById('theme-toggle')?.addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'
+  document.documentElement.setAttribute('data-theme', next)
+  localStorage.setItem('theme', next)
+})
+
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // Sticky nav border once the page scrolls
