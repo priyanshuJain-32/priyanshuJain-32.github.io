@@ -1,9 +1,9 @@
 import './style.css'
 import { renderBooks } from './books'
-// import { renderJourney } from './journey'  // re-enable once milestones are confirmed
+import { renderJourney } from './journey'
 
 renderBooks()
-// renderJourney()
+renderJourney()
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
