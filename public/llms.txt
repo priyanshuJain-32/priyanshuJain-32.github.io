@@ -1,0 +1,19 @@
+# Priyanshu Jain
+
+> AI engineer based in India. Builds LLM systems for enterprise customers and measures whether they work: LLM evaluation, agents, MCP, forward deployed engineering.
+
+## Experience
+- Turing (Sep 2024 – Dec 2026): LLM Data Scientist, later Engineering Manager, running LLM evaluation and training-data programmes for some of the largest US AI labs.
+- Vekto AI (Jan 2026 – Sep 2026): Technical co-founder. Built Migratech, which migrates TIBCO integrations to MuleSoft/Azure.
+- Brane Enterprises (May 2021 – Aug 2024): Associate Solution Leader, B2B enterprise solutions.
+- Merchant navy (2014 – 2018): Deck Cadet to Junior Officer on container ships and tankers; Second Mate certificate of competency (2017).
+
+## Education
+- MBA, IIM Kashipur (2019 – 2021)
+- BS Data Science, IIT Madras (ongoing)
+- B.Sc Nautical Science, Indian Maritime University
+
+## Links
+- Portfolio: https://priyanshujain-32.github.io/
+- LinkedIn: https://www.linkedin.com/in/priyanshu-jain-iim
+- GitHub: https://github.com/priyanshuJain-32
