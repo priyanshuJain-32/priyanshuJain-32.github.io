@@ -209,3 +209,7 @@ h1 em { color: var(--ink-2); }
 :root[data-theme="dark"] .theme-toggle .moon { display: none; }
 .nav { gap: 12px; }
 .nav-right { display: flex; align-items: center; }
+
+/* outside work */
+.outside { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 17px; max-width: 760px; }
+.outside span { display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
