@@ -1,0 +1,675 @@
+{
+ "themes": [
+  "AI, technology & science",
+  "Shipping, economics & finance",
+  "Climate & society",
+  "Focus & how to work",
+  "Science fiction",
+  "Classics & literature",
+  "Mystery & thrillers",
+  "History"
+ ],
+ "books": [
+  {
+   "title": "Breakneck: China's Quest to Engineer the Future",
+   "author": "Dan Wang",
+   "theme": "AI, technology & science",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Everything Is Tuberculosis",
+   "author": "John Green",
+   "theme": "AI, technology & science",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Infinity Machine",
+   "author": "Sebastian Mallaby",
+   "theme": "AI, technology & science",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "A Brief History of Time",
+   "author": "Stephen W. Hawking",
+   "theme": "AI, technology & science",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Nikola Tesla",
+   "author": "Sean Patrick",
+   "theme": "AI, technology & science",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "SuperFreakonomics",
+   "author": "Steven D. Levitt",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Box",
+   "author": "Marc Levinson",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "A Concise Guide to Macroeconomics",
+   "author": "David A. Moss",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "The book has been a teacher to me. Reading each and every page was like being in a lecture, but the lecturer was not boring this time.  Macroeconomics which might seem confusing has been made simple in this book. Anyone starting in their MBA careers or aspiring to learn about how the world generally works should read it.",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "An Essay on the Principle of Population",
+   "author": "Thomas Robert Malthus",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "Financial Intelligence",
+   "author": "Karen Berman",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "The Shock Doctrine",
+   "author": "Naomi Klein",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "Crashed",
+   "author": "Adam Tooze",
+   "theme": "Shipping, economics & finance",
+   "shelf": "currently-reading",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Investment Valuation",
+   "author": "Aswath Damodaran",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Managerial Economics and Business Strategy",
+   "author": "Michael R. Baye",
+   "theme": "Shipping, economics & finance",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Environmental Security",
+   "author": "Rita Floyd",
+   "theme": "Climate & society",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2021",
+   "count": 1
+  },
+  {
+   "title": "Falter",
+   "author": "Bill McKibben",
+   "theme": "Climate & society",
+   "shelf": "read",
+   "featured": false,
+   "review": "Fantastic work on covering all the crucial aspects of current as well as past issues. This book does not leave its link even for a short moment throughout. Simple language adds to the understanding and clarity it delivers in such a coherent manner. Books like these have the power to change paradigms and create the kind of awakening we need today in youth. How he has pointed to Ayn Rand's misleading philosophy, AI and CRISPR it's remarkable. Indeed inequality and climate crisis are the biggest threats society is facing right now. Overall this is the most important book one will ever read in a lifetime.",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "The Madhouse Effect",
+   "author": "Michael E. Mann",
+   "theme": "Climate & society",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Uninhabitable Earth: Life After Warming",
+   "author": "David Wallace-Wells",
+   "theme": "Climate & society",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "12 Rules for Life: An Antidote to Chaos",
+   "author": "Jordan B. Peterson",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "Deep Work",
+   "author": "Cal Newport",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "How to Win Friends & Influence People",
+   "author": "Dale Carnegie",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Managing Oneself",
+   "author": "Peter F. Drucker",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Stolen Focus",
+   "author": "Johann Hari",
+   "theme": "Focus & how to work",
+   "shelf": "currently-reading",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "The Secret",
+   "author": "Rhonda Byrne",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Who Moved My Cheese?",
+   "author": "Spencer Johnson",
+   "theme": "Focus & how to work",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "2001: A Space Odyssey",
+   "author": "Arthur C. Clarke",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "2010: Odyssey Two",
+   "author": "Arthur C. Clarke",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Foundation",
+   "author": "Isaac Asimov",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Ready Player One",
+   "author": "Ernest Cline",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Hitchhiker's Guide to the Galaxy",
+   "author": "Douglas Adams",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Humans",
+   "author": "Matt Haig",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "The story told from a unique perspective surprises you on the first page. After that, its becomes difficult to put down. One wants to know how does this guest has found our home. Its akin to showing your car to your best friend as listening to them try it out for the first time. You want to know their expressions, their stupid questions about seemingly normal things and the fun that you get by experiencing it. The story is easy to imagine, the experience even intrigues the reader to imagine, what if I was on some other planet.  Matt Haig did it and helped me find meaning in life once again. Just like he did with Midnight Library. Thank you.",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Last Question",
+   "author": "Isaac Asimov",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Midnight Library",
+   "author": "Matt Haig",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Three-Body Problem",
+   "author": "Liu Cixin",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": true,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2021",
+   "count": 1
+  },
+  {
+   "title": "The Time Machine",
+   "author": "H.G. Wells",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "1984",
+   "author": "George Orwell",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "count": 1
+  },
+  {
+   "title": "Frankenstein",
+   "author": "Mary Wollstonecraft Shelley",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "count": 1
+  },
+  {
+   "title": "Animal Farm",
+   "author": "George Orwell",
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Silo trilogy",
+   "author": "Hugh Howey",
+   "count": 3,
+   "theme": "Science fiction",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": ""
+  },
+  {
+   "title": "Ghachar Ghochar",
+   "author": "Vivek Shanbhag",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Kite Runner",
+   "author": "Khaled Hosseini",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Rebecca",
+   "author": "Daphne du Maurier",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2021",
+   "count": 1
+  },
+  {
+   "title": "Dracula",
+   "author": "Bram Stoker",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "The Living Corpse",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "Dr. Jekyll and Mr. Hyde",
+   "author": "Robert Louis Stevenson",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "Notes from Underground",
+   "author": "Fyodor Dostoevsky",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "On the Significance of Science and Art",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Cause Of It All",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Grand Inquisitor",
+   "author": "Fyodor Dostoevsky",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Power Of Darkness",
+   "author": "Leo Tolstoy",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2019",
+   "count": 1
+  },
+  {
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2018",
+   "count": 1
+  },
+  {
+   "title": "Harry Potter series",
+   "author": "J.K. Rowling",
+   "count": 7,
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": ""
+  },
+  {
+   "title": "The Alchemist",
+   "author": "Paulo Coelho",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "The Metamorphosis",
+   "author": "Franz Kafka",
+   "theme": "Classics & literature",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "The Hollow Man",
+   "author": "John Dickson Carr",
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The Woman in the Window",
+   "author": "A.J. Finn",
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2021",
+   "count": 1
+  },
+  {
+   "title": "Contagion",
+   "author": "Robin Cook",
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2020",
+   "count": 1
+  },
+  {
+   "title": "Deception Point",
+   "author": "Dan Brown",
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Sherlock Holmes stories",
+   "author": "Arthur Conan Doyle",
+   "count": 7,
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": ""
+  },
+  {
+   "title": "Shutter Island",
+   "author": "Dennis Lehane",
+   "theme": "Mystery & thrillers",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  },
+  {
+   "title": "Greek Mythology: A Concise Guide",
+   "author": "Robert Carlson",
+   "theme": "History",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "Joseph Stalin: A Life from Beginning to End",
+   "author": "Hourly History",
+   "theme": "History",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "2026",
+   "count": 1
+  },
+  {
+   "title": "The First World War",
+   "author": "John Keegan",
+   "theme": "History",
+   "shelf": "read",
+   "featured": false,
+   "review": "",
+   "year": "",
+   "count": 1
+  }
+ ],
+ "totalRead": 78
+}

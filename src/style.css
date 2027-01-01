@@ -119,3 +119,38 @@ h1 em { color: var(--ink-2); }
   .hero { padding-top: 64px; }
 }
 @media (max-width: 520px) { .nav nav a:nth-child(3) { display: none; } .card.feature h3 { font-size: 38px; } }
+
+/* bookshelf */
+.section-head p a { color: var(--accent); }
+.shelf-label { font: 13px var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: .06em; margin: 44px 0 16px; font-weight: 400; }
+.shelf-now { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.now-card { border: 1px solid var(--ink); border-radius: 14px; padding: 22px 24px; }
+.now-card .tag { font: 12px var(--mono); }
+.now-card h4 { font: 400 28px/1.15 var(--serif); margin-top: 10px; }
+.now-card h4 small, .spine h4 small { display: block; font: 13px/1.35 var(--sans); color: var(--ink-2); margin-top: 6px; }
+.now-card p { color: var(--ink-2); font-size: 14px; margin-top: 6px; }
+.spines { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.spine { background: var(--c); color: #f3eee6; border-radius: 4px 12px 12px 4px; padding: 20px 18px 18px 24px; min-height: 190px;
+  display: flex; flex-direction: column; justify-content: space-between; position: relative; box-shadow: inset 6px 0 0 rgba(0,0,0,.22);
+  transition: transform .2s; }
+.spine:hover { transform: translateY(-4px) rotate(-.6deg); }
+.spine h4 { font: 400 25px/1.1 var(--serif); }
+.spine h4 small { color: rgba(243,238,230,.75); }
+.spine figcaption { font: 12px var(--mono); opacity: .8; }
+.themes { border-top: 1px solid var(--ink); }
+.themes details { border-bottom: 1px solid var(--line); }
+.themes summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: baseline; padding: 18px 0;
+  font: 400 26px var(--serif); }
+.themes summary::-webkit-details-marker { display: none; }
+.themes summary::after { content: '+'; font: 20px var(--mono); color: var(--accent); margin-left: 16px; }
+.themes details[open] summary::after { content: '–'; }
+.themes summary .count { font: 13px var(--mono); color: var(--ink-2); margin-left: auto; }
+.themes ul { list-style: none; columns: 2; column-gap: 40px; padding: 0 0 22px; }
+.themes li { break-inside: avoid; padding: 5px 0; font-size: 15px; }
+.themes li span, .themes li em { color: var(--ink-2); }
+.themes li q { display: block; font: italic 15px/1.45 var(--serif); color: var(--ink-2); margin-top: 4px; }
+@media (max-width: 860px) {
+  .shelf-now { grid-template-columns: 1fr; }
+  .spines { grid-template-columns: repeat(2, 1fr); }
+  .themes ul { columns: 1; }
+}
