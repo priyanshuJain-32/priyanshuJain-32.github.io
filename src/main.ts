@@ -21,7 +21,7 @@ window.addEventListener('scroll', onScroll, { passive: true })
 onScroll()
 
 // Reveal sections and cards as they enter the viewport
-const revealables = document.querySelectorAll<HTMLElement>('.section-head, .card, .timeline li, .reels figure, .cols > div, .edu > div, .spine, .now-card, .stop')
+const revealables = document.querySelectorAll<HTMLElement>('.section-head, .card, .timeline li, .cols > div, .edu > div, .spine, .now-card, .stop')
 revealables.forEach((el) => el.classList.add('reveal'))
 const revealer = new IntersectionObserver((entries) => {
   for (const e of entries) {
@@ -48,21 +48,6 @@ const counter = new IntersectionObserver((entries) => {
   }
 }, { threshold: 0.6 })
 if (!reduced) document.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => counter.observe(el))
-
-// Lazy-load reels and only play them while visible
-const videos = document.querySelectorAll<HTMLVideoElement>('video[data-src]')
-const player = new IntersectionObserver((entries) => {
-  for (const e of entries) {
-    const v = e.target as HTMLVideoElement
-    if (e.isIntersecting) {
-      if (!v.src && v.dataset.src) v.src = v.dataset.src
-      if (!reduced) void v.play().catch(() => undefined)
-    } else {
-      v.pause()
-    }
-  }
-}, { threshold: 0.35 })
-videos.forEach((v) => player.observe(v))
 
 const year = document.getElementById('year')
 if (year) year.textContent = String(new Date().getFullYear())
