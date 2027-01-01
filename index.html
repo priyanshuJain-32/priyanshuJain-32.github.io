@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu Jain · Forward Deployed & AI Engineer</title>
+    <meta name="description" content="Priyanshu Jain builds LLM systems for enterprise customers and measures whether they work. Forward deployed engineering, agents, MCP, LLM evaluation." />
+    <meta property="og:title" content="Priyanshu Jain · Forward Deployed & AI Engineer" />
+    <meta property="og:description" content="I build LLM systems for enterprise customers, and measure whether they work." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#top">PJ<span>.</span></a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#motion">Motion</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero wrap">
+        <p class="kicker">Forward Deployed Engineer · AI Engineer · LLM Evaluation</p>
+        <h1>I build LLM systems for enterprise customers, <em>and measure whether they work.</em></h1>
+        <p class="lede">
+          Co-founder and sole engineer at Vekto AI, where I took a customer from on-site discovery to a
+          production migration platform. Before that I led AI training and evaluation programmes for the
+          largest US AI labs at Turing. I started my career on the bridge of container ships.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See the work</a>
+          <a class="btn" href="https://www.linkedin.com/in/priyanshu-jain-iim" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/priyanshuJain-32" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+
+      <section class="stats wrap" aria-label="Highlights">
+        <div><b data-count="157">157</b><span>TIBCO processes migrated to MuleSoft and Azure by a tool I built</span></div>
+        <div><b data-count="250">250</b><span>people in the largest AI data programme I led</span></div>
+        <div><b data-count="79">79</b><span>DevOps tools behind one governed MCP gateway</span></div>
+        <div><b>0.5%</b><span>top of ~6,500 Kaggle teams (silver medal)</span></div>
+      </section>
+
+      <section id="work" class="wrap section">
+        <div class="section-head">
+          <span class="num">01</span>
+          <h2>Selected work</h2>
+          <p>Client work is described without customer names or code. Public repos are linked.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card feature">
+            <div class="meta"><span class="tag live">Production</span><span>Vekto AI · 2026</span></div>
+            <h3>Migratech</h3>
+            <p class="sub">AI-assisted migration of TIBCO BusinessWorks to MuleSoft 4 and Azure Logic Apps</p>
+            <p>
+              Started on site with the customer's integration team to find the real bottleneck. LLM-first
+              generation gave output that couldn't be verified, so I rebuilt the pipeline around staged
+              parsing and rule checks, and turned corrections from three integration experts into
+              regression tests. I shadowed the customer's developers until they used it without training,
+              and cut the interface from eight controls to two.
+            </p>
+            <ul class="results">
+              <li><b>157</b> processes migrated</li>
+              <li><b>$20K → $30K</b> pilot grew into a follow-on contract</li>
+              <li><b>8 → 2</b> controls, adopted without formal training</li>
+            </ul>
+            <p class="stack">Python · FastAPI · Vue · Claude Code · GitHub Actions · Render</p>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">Open source</span><span>2026</span></div>
+            <h3>mule2logic</h3>
+            <p class="sub">MuleSoft → Azure Logic Apps Standard migration platform</p>
+            <p>
+              Parses Mule projects into an intermediate representation, transforms and validates them, and
+              emits complete Logic Apps projects, with agent orchestration for the parts rules can't cover.
+            </p>
+            <p class="stack">Python · FastAPI · TypeScript CLI · Bicep</p>
+            <a class="link" href="https://github.com/priyanshuJain-32/mule2logic-cli" target="_blank" rel="noopener">View repo →</a>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">Evaluation</span><span>2026</span></div>
+            <h3>Text-to-SQL, tested on business questions</h3>
+            <p class="sub">A frozen 192-task suite on an enterprise-style database</p>
+            <p>
+              A model that scores 88.8% on the Spider benchmark answered under half of 132 real business
+              questions. The suite also checks whether a model abstains when the data can't answer, and
+              whether it refuses unsafe requests. Graded by execution, including a trap database.
+            </p>
+            <ul class="results">
+              <li><b>88.8% → 48%</b> benchmark vs business questions</li>
+              <li><b>29% → 53%</b> retrieval recall after fixes</li>
+            </ul>
+            <p class="stack">Python · SQLite · Harbor · open-weight LLMs</p>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">Agents</span><span>Vekto AI · 2026</span></div>
+            <h3>Governed MCP gateway</h3>
+            <p class="sub">79 DevOps tools, one door for AI agents</p>
+            <p>
+              Gives agents access to DevOps tooling through the Model Context Protocol, with role-based
+              access and an audit trail for every call, so a team can let agents act without losing control.
+            </p>
+            <p class="stack">MCP · Python · RBAC · audit logging</p>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">RAG</span><span>Vekto AI · 2026</span></div>
+            <h3>Guarded RAG assistant</h3>
+            <p class="sub">Question answering over client project documents</p>
+            <p>
+              Retrieval over project documents with PII redaction on the way in, and prompt-injection and
+              output-leak guardrails on the way out.
+            </p>
+            <p class="stack">RAG · guardrails · PII redaction</p>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">Evaluation</span><span>Turing · 2024–26</span></div>
+            <h3>Coding agents and frontier models, under test</h3>
+            <p class="sub">What breaks, and how you catch it</p>
+            <p>
+              Nine months evaluating six coding-agent harnesses, including Claude Code and Codex, turn by turn
+              against milestone criteria. Led 49 scientists and engineers producing 5,000+ adversarial coding
+              samples that exposed failures in frontier LLMs.
+            </p>
+            <p class="stack">Agent evals · red-teaming · RLHF / RLEF data</p>
+          </article>
+
+          <article class="card">
+            <div class="meta"><span class="tag">ML</span><span>Kaggle · 2026</span></div>
+            <h3>Silver medal, ROGII Wellbore Geology</h3>
+            <p class="sub">31st of ~6,500 teams worldwide</p>
+            <p>Top 0.5% in a geology prediction competition on drilling data.</p>
+            <p class="stack">Python · machine learning</p>
+          </article>
+
+          <article class="card soon">
+            <div class="meta"><span class="tag">In progress</span><span>2027</span></div>
+            <h3>Vessel ETA on Google Cloud</h3>
+            <p class="sub">From ship-tracking data to a monitored prediction service</p>
+            <p>
+              Public AIS data in BigQuery, a Vertex AI training pipeline, serving on Cloud Run with drift
+              monitoring and CI/CD, and an LLM agent on top that answers berth-window questions.
+            </p>
+            <p class="stack">GCP · Vertex AI · BigQuery · Cloud Run · Terraform</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="motion" class="wrap section">
+        <div class="section-head">
+          <span class="num">02</span>
+          <h2>Motion lab</h2>
+          <p>
+            Short explainer videos generated entirely from code with Remotion: GPU particle systems in
+            WebGL, synthesised soundtracks, every frame a pure function of time.
+          </p>
+        </div>
+        <div class="reels">
+          <figure><video data-src="/media/x_morph.mp4" poster="/media/x_morph.jpg" muted loop playsinline></video><figcaption>Particle morph · 72k particles</figcaption></figure>
+          <figure><video data-src="/media/x_tunnel.mp4" poster="/media/x_tunnel.jpg" muted loop playsinline></video><figcaption>Agent tunnel · 3D flythrough</figcaption></figure>
+          <figure><video data-src="/media/style_chart.mp4" poster="/media/style_chart.jpg" muted loop playsinline></video><figcaption>Data story · animated chart</figcaption></figure>
+          <figure><video data-src="/media/style_blueprint.mp4" poster="/media/style_blueprint.jpg" muted loop playsinline></video><figcaption>Blueprint · system sketch</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="experience" class="wrap section">
+        <div class="section-head">
+          <span class="num">03</span>
+          <h2>Experience</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="when">Jan 2026 – Dec 2026</div>
+            <div>
+              <h3>Technical Co-founder <span>· Vekto AI, Bengaluru</span></h3>
+              <p>Co-founder and sole engineer. Enterprise AI tooling for integration and migration: Migratech, the MCP gateway and the RAG assistant.</p>
+            </div>
+          </li>
+          <li>
+            <div class="when">Sep 2024 – Dec 2026</div>
+            <div>
+              <h3>LLM Data Scientist <span>· Turing, remote</span></h3>
+              <p>
+                AI training and evaluation programmes for the largest US AI labs. Promoted Trainer → Pod Lead in
+                three weeks, later Engineering Manager. Led a 250-person agentic data programme and a 90-person
+                team that delivered three weeks ahead of the rest. Delivery Excellence Award ("Client First"), 2026.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="when">May 2021 – Aug 2024</div>
+            <div>
+              <h3>Associate Solution Leader <span>· Brane Enterprises, Hyderabad</span></h3>
+              <p>
+                B2B solutions with enterprise clients: discovery workshops, BPMN process mapping and requirements
+                for a hotel chain's legacy ERP, and the proof of concept that won a deal with India's
+                third-largest emergency ambulance provider. Also pricing strategy, and reporting automation that
+                saved 250+ staff-hours a month.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="when">Nov 2014 – Aug 2018</div>
+            <div>
+              <h3>Deck Cadet → Junior Officer <span>· XT Ships Management</span></h3>
+              <p>
+                22 months at sea on container ships, including MSC Albany and ZIM Livorno, across 28 ports in 21
+                countries. Bridge watches, cargo operations and port clearance. Holds a Second Mate certificate
+                of competency (STCW II/1).
+              </p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu">
+          <div><h4>BS, Data Science and Applications</h4><p>IIT Madras · GPA 9.10 · Academic Gold Medal</p></div>
+          <div><h4>MBA, Analytics</h4><p>IIM Kashipur</p></div>
+          <div><h4>B.Sc, Nautical Science</h4><p>Indian Maritime University, Chennai</p></div>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <div class="section-head">
+          <span class="num">04</span>
+          <h2>How I work</h2>
+        </div>
+        <div class="cols">
+          <div><h4>Start where the work is</h4><p>Sit with the people doing the job before choosing a use case. The bottleneck is rarely where the brief says it is.</p></div>
+          <div><h4>Measure before shipping</h4><p>Define what correct looks like, build the eval, then build the system. A benchmark score is not a business result.</p></div>
+          <div><h4>Leave it running</h4><p>Regression tests, CI and a team that can run it without me. Adoption is the outcome, not the demo.</p></div>
+        </div>
+      </section>
+
+      <section id="contact" class="wrap section contact">
+        <h2>Building something with LLMs that has to work in production?</h2>
+        <p>Open to forward deployed, AI engineering and AI product roles in India and Germany.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:priyanshu.jain1329@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/priyanshu-jain-iim" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/priyanshuJain-32" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>© <span id="year">2027</span> Priyanshu Jain</span>
+      <span>Built with TypeScript and Vite</span>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
